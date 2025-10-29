@@ -1,14 +1,14 @@
-# 😎 Felipe Sokulski
+ 😎 Felipe Sokulski
 
-**Olá, pessoal!**
+**Hello, Guys!**
 
-Sou estudante de **Ciência da Computação**, apaixonado por tecnologia, lógica e desenvolvimento web.  
-Busco constantemente aprimorar minhas habilidades para me tornar um profissional qualificado e contribuir com o mundo tecnológico de forma criativa e inovadora.  
-Se quiser, pode me encontrar no [LinkedIn](https://www.linkedin.com/in/seu-linkedin) ou conferir meus repositórios abaixo! 🚀
+I’m a Computer Science student passionate about programming, logic, and web development.  
+I’m constantly improving my skills to become a qualified professional and contribute to the technological world with creativity and innovation.  
+Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/seu-linkedin) or check out my repositories below! 🚀
 
 ---
 
-## 💻 Linguagens e Tecnologias:
+## 🧠 Languages and Technologies:
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60" />
@@ -24,8 +24,7 @@ Se quiser, pode me encontrar no [LinkedIn](https://www.linkedin.com/in/seu-linke
 
 ---
 
-## 📊 Estatísticas do GitHub:
-
+## 📊 GitHub Stats:
 <div align="center">
 
 <a href="https://github.com/FelipeSokulskiDev">
