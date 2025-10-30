@@ -4,7 +4,7 @@
 
 I’m a Computer Science student passionate about programming, logic, and web development.  
 I’m constantly improving my skills to become a qualified professional and contribute to the technological world with creativity and innovation.  
-Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/seu-linkedin) or check out my repositories below! 🚀
+Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/felipekrupasokulski/) or check out my repositories below! 🚀
 
 ---
 
