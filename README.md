@@ -23,16 +23,4 @@ Feel free to reach me on [LinkedIn](https://www.linkedin.com/in/felipekrupasokul
 
 ---
 
-## 📊 GitHub Stats:
-<div align="center">
-
-<a href="https://github.com/FelipeSokulskiDev">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FelipeSokulskiDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeSokulskiDev&layout=compact&langs_count=7&theme=tokyonight"/>
-</a>
-
-</div>
-
----
-
 > “A tecnologia move o mundo, mas são as pessoas que o transformam.” — Steve Jobs
